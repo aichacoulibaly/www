@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>国名を国旗の画像</title>
+</head>
+<body>
+<h2>人口の多い国ランキング</h2>
+<ol>
+    <li>中国</li>
+    <li>インド</li>
+    <li>アメリカ</li>
+    <li>インドネシア</li>
+    </ol>
+<button onclick="add5()">国旗表示で</button>
+
+<script>
+    
+     function add5() {
+  const flags = ["img/flag_CHN.png", "img/flag_IDN.png", "img/flag_USA.png", "img/flag_IND.png"];  
+   const items = document.querySelectorAll("li");
+   items.forEach((item, i) => {
+     const img = document.createElement("img");
+     img.src = flags[i];
+     img.width = 30;
+     item.textContent = "";
+     item.appendChild(img);
+   });
+ }
+</script>
+</body>
+</html>
