@@ -1,0 +1,60 @@
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f5f2eb;
+   margin: 0;
+   padding: 30px;
+   color: #333;
+}
+/* Grand titre */
+h1 {
+   text-align: center;
+   color: #333;
+   margin-bottom: 30px;
+}
+/* Sous-titres */
+h2 {
+   font-size: 20px;
+   margin-bottom: 15px;
+}
+/* Paragraphes */
+p {
+   color: #666;
+}
+/* Liste des produits */
+select, input {
+   padding: 10px;
+   margin: 10px;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+}
+/* Bouton */
+button {
+   background-color: #477d78;
+   color: white;
+   padding: 10px 18px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+}
+button:hover {
+   background-color: #315e59;
+}
+/* Tableau */
+table {
+   width: 100%;
+   border-collapse: collapse;
+   margin-top: 20px;
+   background-color: white;
+}
+th, td {
+   padding: 12px;
+   border-bottom: 1px solid #ddd;
+   text-align: center;
+}
+th {
+   background-color: #e9e6df;
+}
+/* Titres et zones de commande */
+h2, table, p {
+   margin-top: 20px;
+}
